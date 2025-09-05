@@ -150,7 +150,7 @@ financial-data-lake-platform/
 ### 1️⃣ **Initialize Platform**
 ```bash
 # Clone and setup
-git clone <repository-url>
+git clone https://github.com/Shree-ranjan/Financial-Data-Lake-Platform.git
 cd financial-data-lake-platform
 uv sync
 
