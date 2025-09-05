@@ -106,7 +106,7 @@ Perfect for showcasing on professional networks like LinkedIn and GitHub!
 
 1. **Clone the repository**
 ```bash
-git clone <repository-url>
+git clone https://github.com/Shree-ranjan/Financial-Data-Lake-Platform.git
 cd financial-data-lake-platform
 ```
 
